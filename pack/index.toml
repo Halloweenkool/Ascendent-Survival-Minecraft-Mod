@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/hardmode.pw.toml"
-hash = "7966f895c226cfb6654e1b1cf4abe6429fe31945d5030ad5b28332f2eae4f856"
+hash = "fe0cb06b6256861a280dc8a6e3e2efbe007f5c23b23dfa78642f36a5ee957eec"
 metafile = true
 
 [[files]]
