@@ -1,12 +1,12 @@
 name = "HardMode"
 author = "polishape"
-version = "1.1.32"
+version = "1.1.33"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2a528ffd27aa4dbe3c40c184d7d3470fe0b9aece1c548b0fe7dab724323a5c22"
+hash = "ef45a78976fad653a47396723019df61450719c3ae5cba241808a015b15b3868"
 
 [versions]
 minecraft = "26.1.2"
