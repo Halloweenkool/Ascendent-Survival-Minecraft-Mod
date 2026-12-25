@@ -1,8 +1,8 @@
 name = "HardMode"
-filename = "HardMode-1.1.34.jar"
+filename = "HardMode-1.1.35.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Halloweenkool/Ascendent-Survival-Minecraft-Mod/releases/download/v1.1.34/HardMode-1.1.34.jar"
+url = "https://github.com/Halloweenkool/Ascendent-Survival-Minecraft-Mod/releases/download/v1.1.35/HardMode-1.1.35.jar"
 hash-format = "sha512"
-hash = "b97a9ee75ac6e640ee3ca5bce0a5a6efe43b0775393e0574277b7f15dabb68fe5ee163ed9a2ca4f9d27f32f32ce65dc572a5e12c685d25bd03e9e0ac641efc2c"
+hash = "ad541d9bb91453dfd75b60bc8a94cba7973bf15487221f5f688b183580c274dce3536e426334d8c59287578337bb7d7109e3e8c1955f00428cc048dd626c10a0"
